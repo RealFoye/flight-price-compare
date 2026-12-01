@@ -1,0 +1,239 @@
+{
+  "resCode": 0,
+  "resDesc": "请求成功",
+  "resType": 0,
+  "body": {
+    "FlightInfoSimpleList": [
+      {
+        "flightNo": "MU5186",
+        "airCompanyCode": "MU",
+        "airCompanyName": "东方航空",
+        "originAirportCode": "PKX",
+        "oapname": "北京大兴国际机场",
+        "offPoint": "T1",
+        "arriveAirportCode": "PVG",
+        "aapname": "上海浦东国际机场",
+        "boardPoint": "",
+        "departureCityCode": "BJS",
+        "arrivalCityCode": "SHA",
+        "flyOffTime": "2026-12-21 07:30",
+        "arrivalTime": "2026-12-21 09:45",
+        "equipmentName": "空客332(宽)",
+        "stopNum": 0,
+        "sd": "",
+        "mac": "",
+        "man": "",
+        "mfn": "",
+        "pt": 50,
+        "ot": 140,
+        "cot": 70,
+        "lcp": 420,
+        "lcd": "2折经济舱",
+        "lbcp": 1075,
+        "lbcd": "折扣公务舱",
+        "productPrices": {
+          "0": 420
+        },
+        "cfts": [
+          {
+            "id": 1,
+            "rd": "2折经济舱",
+            "ap": "420",
+            "adr": "2.0",
+            "cp": "420",
+            "bp": "220",
+            "iv": "A",
+            "tr": 0,
+            "mrt": 0,
+            "mrcn": "",
+            "pt": 45,
+            "fareRuleCode": "IFR100042",
+            "pin": [
+              "2"
+            ],
+            "slps": []
+          },
+          {
+            "id": 2,
+            "rd": "折扣公务舱",
+            "ap": "1075",
+            "adr": "1.3",
+            "cp": "1075",
+            "bp": "840",
+            "iv": "A",
+            "tr": 0,
+            "mrt": 0,
+            "mrcn": "",
+            "pt": 1,
+            "pin": [
+              "4"
+            ],
+            "slps": []
+          }
+        ],
+        "tags": [],
+        "sts": {
+          "fbi": "东航MU5186",
+          "equipmentName": "空客332(宽)",
+          "fRate": "到达准点率97%",
+          "fYear": "机龄11.2年",
+          "wifi": "免费上网",
+          "mfg": "有早餐",
+          "bridge": "航班廊桥率81%",
+          "adl": "平均延误17分钟",
+          "clp": "航班取消率10%"
+        }
+      },
+      {
+        "flightNo": "3U5124",
+        "airCompanyCode": "3U",
+        "airCompanyName": "四川航空",
+        "originAirportCode": "PEK",
+        "oapname": "北京首都国际机场",
+        "offPoint": "T1",
+        "arriveAirportCode": "PVG",
+        "aapname": "上海浦东国际机场",
+        "boardPoint": "T2",
+        "departureCityCode": "BJS",
+        "arrivalCityCode": "SHA",
+        "flyOffTime": "2026-12-21 07:00",
+        "arrivalTime": "2026-12-21 08:55",
+        "equipmentName": "空客321(窄)",
+        "stopNum": 0,
+        "sd": "",
+        "mac": "MU",
+        "man": "东方航空",
+        "mfn": "MU5100",
+        "pt": 50,
+        "ot": 140,
+        "cot": 70,
+        "lcp": 700,
+        "lcd": "3.3折经济舱",
+        "lbcp": 0,
+        "productPrices": {
+          "0": 700
+        },
+        "cfts": [
+          {
+            "id": 1,
+            "rd": "3.3折经济舱",
+            "ap": "700",
+            "adr": "3.3",
+            "cp": "1080",
+            "bp": "220",
+            "iv": "A",
+            "tr": 0,
+            "mrt": 0,
+            "mrcn": "",
+            "pt": 1,
+            "pin": [
+              "2"
+            ],
+            "slps": []
+          }
+        ],
+        "tags": [],
+        "sts": {
+          "fbi": "川航3U5124(共享)",
+          "equipmentName": "空客321(窄)",
+          "fRate": "到达准点率100%",
+          "fYear": "机龄1.1年",
+          "mfg": "热早餐",
+          "bridge": "航班廊桥率90%",
+          "adl": "平均延误9分钟",
+          "clp": "航班取消率0%"
+        }
+      },
+      {
+        "flightNo": "HU7601",
+        "airCompanyCode": "HU",
+        "airCompanyName": "新海航｜海南航空",
+        "originAirportCode": "PEK",
+        "oapname": "北京首都国际机场",
+        "offPoint": "T2",
+        "arriveAirportCode": "SHA",
+        "aapname": "上海虹桥国际机场",
+        "boardPoint": "T2",
+        "departureCityCode": "BJS",
+        "arrivalCityCode": "SHA",
+        "flyOffTime": "2026-12-21 07:25",
+        "arrivalTime": "2026-12-21 09:35",
+        "equipmentName": "波音787-9(大)",
+        "stopNum": 0,
+        "sd": "",
+        "mac": "",
+        "man": "",
+        "mfn": "",
+        "pt": 50,
+        "ot": 140,
+        "cot": 70,
+        "lcp": 670,
+        "lcd": "3.2折超值折扣",
+        "lbcp": 1500,
+        "lbcd": "1.8折公务舱",
+        "productPrices": {
+          "0": 670
+        },
+        "cfts": [
+          {
+            "id": 1,
+            "rd": "3.2折超值折扣",
+            "ap": "670",
+            "adr": "3.2",
+            "cp": "670",
+            "bp": "220",
+            "iv": "A",
+            "tr": 0,
+            "mrt": 0,
+            "mrcn": "",
+            "pt": 45,
+            "fareRuleCode": "IFR100009",
+            "pin": [
+              "2"
+            ],
+            "slps": []
+          },
+          {
+            "id": 2,
+            "rd": "1.8折公务舱",
+            "ap": "1500",
+            "adr": "1.8",
+            "cp": "1500",
+            "bp": "840",
+            "iv": "2",
+            "tr": 0,
+            "mrt": 0,
+            "mrcn": "",
+            "pt": 1,
+            "pin": [
+              "4"
+            ],
+            "slps": []
+          }
+        ],
+        "tags": [
+          {
+            "id": 1897,
+            "name": "精品快线",
+            "IsDifferent": 1,
+            "LimitRemark": "",
+            "Remark": "",
+            "TagAttribute": 0,
+            "MainTagId": 19,
+            "SubTagId": 95
+          }
+        ],
+        "sts": {
+          "fbi": "新海航｜海南航空HU7601",
+          "equipmentName": "波音787-9(大)",
+          "fRate": "到达准点率100%",
+          "fYear": "机龄8.4年",
+          "mfg": "有早餐",
+          "bridge": "航班廊桥率69%",
+          "adl": "平均延误14分钟",
+          "clp": "航班取消率0%"
+        }
+      }
+    ]
+  }
+}

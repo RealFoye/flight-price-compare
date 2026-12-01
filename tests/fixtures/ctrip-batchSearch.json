@@ -1,0 +1,497 @@
+{
+  "status": 0,
+  "msg": "success",
+  "data": {
+    "context": {
+      "searchId": "null-0_1",
+      "finished": true,
+      "flag": 0,
+      "showAuthCode": false
+    },
+    "needUserLogin": false,
+    "lgn": false,
+    "flightItineraryList": [
+      {
+        "itineraryId": "MU5186_1797809400000",
+        "flightSegments": [
+          {
+            "segmentNo": 1,
+            "airlineCode": "MU",
+            "airlineName": "东方航空",
+            "transferCount": 0,
+            "stopCount": 0,
+            "duration": 135,
+            "flightList": [
+              {
+                "flightNo": "MU5186",
+                "marketAirlineCode": "MU",
+                "marketAirlineName": "东方航空",
+                "departureCityCode": "BJS",
+                "departureCityName": "北京",
+                "departureAirportCode": "PKX",
+                "departureAirportName": "大兴国际机场",
+                "departureTerminal": "",
+                "arrivalCityCode": "SHA",
+                "arrivalCityName": "上海",
+                "arrivalAirportCode": "PVG",
+                "arrivalAirportName": "浦东国际机场",
+                "arrivalTerminal": "T1",
+                "aircraftName": "空客330(大)",
+                "departureDateTime": "2026-12-21 07:30:00",
+                "arrivalDateTime": "2026-12-21 09:45:00",
+                "duration": 135,
+                "stopCount": 0
+              }
+            ]
+          }
+        ],
+        "priceList": [
+          {
+            "adultPrice": 400,
+            "childPrice": 400,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Service_Packages",
+            "sortPrice": 400,
+            "servicePackage": {
+              "id": "180",
+              "price": 48,
+              "sequenceNo": 0,
+              "segmentNo": 0
+            },
+            "restrictionList": [],
+            "penalty": {
+              "defaultPenaltyTag": "提前退改免费"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "Z",
+                    "discountRate": 0.19,
+                    "productTypes": [
+                      "AirlineMarketing",
+                      "StandardPrice",
+                      "Luggage",
+                      "ServicePackageProduct"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "adultPrice": 386,
+            "childPrice": 386,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Airline",
+            "sortPrice": 386,
+            "restrictionList": [
+              {
+                "type": "Age",
+                "label": "55岁及以上乘客",
+                "description": "仅限55-"
+              },
+              {
+                "type": "MultiPerson",
+                "label": "至少3人",
+                "description": "至少3位成人一起"
+              }
+            ],
+            "penalty": {
+              "defaultPenaltyTag": "提前退改免费"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "Z",
+                    "discountRate": 0.18,
+                    "productTypes": [
+                      "AirlineMarketing",
+                      "LimitedPassengerNum",
+                      "RealLimitProduct",
+                      "LimitedAge",
+                      "LimitedCardType",
+                      "StrongLimitedProduct"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "adultPrice": 399,
+            "childPrice": 399,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Airline",
+            "sortPrice": 399,
+            "restrictionList": [
+              {
+                "type": "Eligibility",
+                "label": "学生",
+                "description": "学生"
+              },
+              {
+                "type": "Age",
+                "label": "16-25岁乘客",
+                "description": "仅限16-26"
+              }
+            ],
+            "penalty": {
+              "defaultPenaltyTag": "提前退改免费"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "Z",
+                    "discountRate": 0.19,
+                    "productTypes": [
+                      "AirlineMarketing",
+                      "LimitedAge",
+                      "RealLimitProduct",
+                      "LimitedStudent",
+                      "LimitedCardType",
+                      "StrongLimitedProduct"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "adultPrice": 399,
+            "childPrice": 420,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Airline",
+            "sortPrice": 399,
+            "restrictionList": [
+              {
+                "type": "Age",
+                "label": "55岁及以上乘客",
+                "description": "仅限55-"
+              }
+            ],
+            "penalty": {
+              "defaultPenaltyTag": "提前退改免费"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "Z",
+                    "discountRate": 0.19,
+                    "productTypes": [
+                      "AirlineMarketing",
+                      "LimitedAge",
+                      "RealLimitProduct",
+                      "LimitedCardType",
+                      "StrongLimitedProduct"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "adultPrice": 400,
+            "childPrice": 400,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Airline",
+            "sortPrice": 400,
+            "restrictionList": [],
+            "penalty": {
+              "defaultPenaltyTag": "提前退改免费"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "Z",
+                    "discountRate": 0.19,
+                    "productTypes": [
+                      "AirlineMarketing",
+                      "StandardPrice",
+                      "Luggage"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "adultPrice": 420,
+            "childPrice": 420,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Airline",
+            "sortPrice": 420,
+            "restrictionList": [],
+            "penalty": {
+              "defaultPenaltyTag": "提前退改免费"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "Z",
+                    "discountRate": 0.2,
+                    "productTypes": [
+                      "AirlineMarketing",
+                      "B2TDirectProdcut",
+                      "B2T"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "adultPrice": 1075,
+            "childPrice": 1075,
+            "cabin": "C",
+            "freeOilFeeAndTax": false,
+            "groupType": "Priority",
+            "sortPrice": 1075,
+            "restrictionList": [],
+            "penalty": {
+              "defaultPenaltyTag": "提前退改免费"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "I",
+                    "discountRate": 0.13,
+                    "productTypes": [
+                      "Normal"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "itineraryId": "G59433_1797811200000",
+        "flightSegments": [
+          {
+            "segmentNo": 1,
+            "airlineCode": "G5",
+            "airlineName": "华夏航空",
+            "transferCount": 0,
+            "stopCount": 0,
+            "duration": 130,
+            "flightList": [
+              {
+                "flightNo": "G59433",
+                "marketAirlineCode": "G5",
+                "marketAirlineName": "华夏航空",
+                "operateAirlineCode": "MF",
+                "operateAirlineName": "厦门航空",
+                "operateFlightNo": "MF8561",
+                "departureCityCode": "BJS",
+                "departureCityName": "北京",
+                "departureAirportCode": "PKX",
+                "departureAirportName": "大兴国际机场",
+                "departureTerminal": "",
+                "arrivalCityCode": "SHA",
+                "arrivalCityName": "上海",
+                "arrivalAirportCode": "PVG",
+                "arrivalAirportName": "浦东国际机场",
+                "arrivalTerminal": "T2",
+                "aircraftName": "波音737(中)",
+                "departureDateTime": "2026-12-21 08:00:00",
+                "arrivalDateTime": "2026-12-21 10:10:00",
+                "duration": 130,
+                "stopCount": 0
+              }
+            ]
+          }
+        ],
+        "priceList": [
+          {
+            "adultPrice": 620,
+            "childPrice": 620,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Service_Packages",
+            "sortPrice": 620,
+            "servicePackage": {
+              "id": "180",
+              "price": 48,
+              "sequenceNo": 0,
+              "segmentNo": 0
+            },
+            "restrictionList": [],
+            "penalty": {
+              "defaultPenaltyTag": "退改¥155起"
+            },
+            "ticketCount": 2,
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "V",
+                    "discountRate": 0.42,
+                    "productTypes": [
+                      "BusinessPriority",
+                      "StandardPrice",
+                      "Luggage",
+                      "ServicePackageProduct"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "adultPrice": 620,
+            "childPrice": 620,
+            "cabin": "Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Priority",
+            "sortPrice": 620,
+            "restrictionList": [],
+            "penalty": {
+              "defaultPenaltyTag": "退改¥155起"
+            },
+            "ticketCount": 2,
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "V",
+                    "discountRate": 0.42,
+                    "productTypes": [
+                      "BusinessPriority",
+                      "StandardPrice",
+                      "Luggage"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "itineraryId": "CA1554_1797825300000,CA8568_1797853200000",
+        "flightSegments": [
+          {
+            "segmentNo": 1,
+            "airlineCode": "CA",
+            "airlineName": "中国国航",
+            "transferCount": 1,
+            "stopCount": 0,
+            "duration": 545,
+            "flightList": [
+              {
+                "flightNo": "CA1554",
+                "marketAirlineCode": "CA",
+                "marketAirlineName": "中国国航",
+                "departureCityCode": "BJS",
+                "departureCityName": "北京",
+                "departureAirportCode": "PEK",
+                "departureAirportName": "首都国际机场",
+                "departureTerminal": "T3",
+                "arrivalCityCode": "WNZ",
+                "arrivalCityName": "温州",
+                "arrivalAirportCode": "WNZ",
+                "arrivalAirportName": "龙湾国际机场",
+                "arrivalTerminal": "T2",
+                "aircraftName": "空客321(中)",
+                "departureDateTime": "2026-12-21 11:55:00",
+                "arrivalDateTime": "2026-12-21 14:30:00",
+                "duration": 155,
+                "stopCount": 0
+              },
+              {
+                "flightNo": "CA8568",
+                "marketAirlineCode": "CA",
+                "marketAirlineName": "中国国航",
+                "departureCityCode": "WNZ",
+                "departureCityName": "温州",
+                "departureAirportCode": "WNZ",
+                "departureAirportName": "龙湾国际机场",
+                "departureTerminal": "T2",
+                "arrivalCityCode": "SHA",
+                "arrivalCityName": "上海",
+                "arrivalAirportCode": "PVG",
+                "arrivalAirportName": "浦东国际机场",
+                "arrivalTerminal": "T2",
+                "aircraftName": "空客321(中)",
+                "departureDateTime": "2026-12-21 19:40:00",
+                "arrivalDateTime": "2026-12-21 21:00:00",
+                "duration": 80,
+                "stopCount": 0
+              }
+            ]
+          }
+        ],
+        "priceList": [
+          {
+            "adultPrice": 400,
+            "childPrice": 400,
+            "cabin": "@Y-Y",
+            "freeOilFeeAndTax": false,
+            "groupType": "Priority",
+            "sortPrice": 400,
+            "restrictionList": [],
+            "penalty": {
+              "defaultPenaltyTag": "退改签说明"
+            },
+            "priceUnitList": [
+              {
+                "flightSeatList": [
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 1,
+                    "seatClass": "T",
+                    "discountRate": 0.12,
+                    "productTypes": [
+                      "HighRisk"
+                    ]
+                  },
+                  {
+                    "segmentNo": 1,
+                    "sequenceNo": 2,
+                    "seatClass": "T",
+                    "discountRate": 0.12,
+                    "productTypes": [
+                      "Normal"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

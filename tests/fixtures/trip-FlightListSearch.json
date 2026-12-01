@@ -1,0 +1,651 @@
+{
+  "ResponseStatus": {
+    "Ack": "Success"
+  },
+  "head": {
+    "retCode": "SUCCESS",
+    "transactionID": "1-mf-20261201233922277-WEB"
+  },
+  "basicInfo": {
+    "recordCount": 225,
+    "currency": "CNY",
+    "regionRoute": "CN",
+    "lowestPrice": {
+      "totalPrice": 632,
+      "averagePrice": 632,
+      "totalTax": 190,
+      "morePrice": {
+        "discountAverage": 632
+      },
+      "adult": {
+        "salePrice": 442,
+        "tax": 190,
+        "discount": 0,
+        "totalPrice": 632,
+        "morePrice": {
+          "ticketTotalPrice": 632,
+          "flightHotelDiscount": 0
+        }
+      },
+      "crossOutAveragePriceList": [],
+      "priceNoteList": []
+    }
+  },
+  "itineraryList": [
+    {
+      "journeyList": [
+        {
+          "journeyNo": 1,
+          "transSectionList": [
+            {
+              "segmentNo": 1,
+              "transportType": "FLIGHT",
+              "departDateTime": "2026-12-22 07:30:00",
+              "arriveDateTime": "2026-12-22 09:45:00",
+              "duration": 135,
+              "departPoint": {
+                "cityCode": "BJS",
+                "airportCode": "PKX",
+                "terminal": ""
+              },
+              "arrivePoint": {
+                "cityCode": "SHA",
+                "airportCode": "PVG",
+                "terminal": "T1"
+              },
+              "flightInfo": {
+                "flightNo": "MU5186",
+                "airlineCode": "MU",
+                "stopList": [],
+                "craftInfo": {
+                  "craftType": "33J",
+                  "name": "Airbus A330-25"
+                }
+              }
+            }
+          ],
+          "duration": 135,
+          "dayCount": 0,
+          "journeyFlags": [
+            "LUGGAGE_DIRECT",
+            "DIRECT"
+          ]
+        }
+      ],
+      "policies": [
+        {
+          "policyId": "(trimmed)",
+          "seatCount": 10,
+          "gradeInfoList": [
+            {
+              "segmentNo": 1,
+              "grade": 1,
+              "journeyNo": 1,
+              "mainSegment": true,
+              "subClass": "Z",
+              "gradeMultilingual": "Economy"
+            }
+          ],
+          "tagList": [
+            {
+              "key": "FREE_CARRY_ON_BAGGAGE",
+              "content": "Carry-on baggage included"
+            },
+            {
+              "key": "FREE_CHECKED_BAGGAGE",
+              "content": "Checked baggage included"
+            },
+            {
+              "key": "PRODUCT_CATEGORY",
+              "content": "None"
+            },
+            {
+              "key": "PRODUCT_NAME",
+              "content": "Economy"
+            },
+            {
+              "key": "TICKET_DESCRIPTION",
+              "content": "Once payment is confirmed, tickets will be issued within 1 hour"
+            },
+            {
+              "key": "SHOW_NOTICE",
+              "content": "{\"cabinClassLabel\":\"Economy\",\"mainSegmentCabinClass\":\"ECONOMY\"}"
+            },
+            {
+              "key": "BI_RECOMMEND_REC_TAG",
+              "content": "Cheapest nonstop"
+            }
+          ],
+          "price": {
+            "totalPrice": 632,
+            "averagePrice": 632,
+            "totalTax": 190,
+            "morePrice": {
+              "discountAverage": 632
+            },
+            "adult": {
+              "salePrice": 442,
+              "tax": 190,
+              "discount": 0,
+              "totalPrice": 632,
+              "morePrice": {
+                "ticketTotalPrice": 632,
+                "flightHotelDiscount": 0
+              }
+            },
+            "crossOutAveragePriceList": [],
+            "priceNoteList": []
+          },
+          "policyFlags": [
+            "CAN_REFUND_CHANGE_FILTER",
+            "LOWEST_PRICE",
+            "DIRECT_LOWEST_PRICE",
+            "FREE_CHECKED_BAGGAGE",
+            "ECONOMY",
+            "FREE_CHECKED_BAGGAGE_STRICT",
+            "CAN_REFUND_FILTER",
+            "CAN_CHANGE_FILTER",
+            "FREE_CARRY_ON_BAGGAGE"
+          ],
+          "policyMainGrade": "Y"
+        }
+      ],
+      "flagList": [
+        "LOW_CARBON_EMISSION",
+        "HAS_CONSIGN",
+        "FREE_CHECKED_BAGGAGE",
+        "ELABORATE_TAG",
+        "HAS_HAND",
+        "DIRECT_FLIGHT",
+        "FREE_CARRY_ON_BAGGAGE"
+      ]
+    },
+    {
+      "journeyList": [
+        {
+          "journeyNo": 1,
+          "transSectionList": [
+            {
+              "segmentNo": 1,
+              "transportType": "FLIGHT",
+              "departDateTime": "2026-12-22 21:35:00",
+              "arriveDateTime": "2026-12-22 23:40:00",
+              "duration": 125,
+              "departPoint": {
+                "cityCode": "BJS",
+                "airportCode": "PKX",
+                "terminal": ""
+              },
+              "arrivePoint": {
+                "cityCode": "SHA",
+                "airportCode": "SHA",
+                "terminal": "T2"
+              },
+              "flightInfo": {
+                "flightNo": "MU123",
+                "airlineCode": "MU",
+                "shareFlightNo": "FM9102",
+                "shareAirlineCode": "FM",
+                "actualAirlineCode": "FM",
+                "stopList": [],
+                "craftInfo": {
+                  "craftType": "73E",
+                  "name": "Boeing 738"
+                }
+              }
+            }
+          ],
+          "duration": 125,
+          "dayCount": 0,
+          "journeyFlags": [
+            "ALL_SHARE_FLIGHT",
+            "SHARE_FLIGHT",
+            "LUGGAGE_DIRECT",
+            "DIRECT"
+          ]
+        }
+      ],
+      "policies": [
+        {
+          "policyId": "(trimmed)",
+          "seatCount": 3,
+          "gradeInfoList": [
+            {
+              "segmentNo": 1,
+              "grade": 1,
+              "journeyNo": 1,
+              "mainSegment": true,
+              "subClass": "Z",
+              "gradeMultilingual": "Economy"
+            }
+          ],
+          "tagList": [
+            {
+              "key": "FREE_CARRY_ON_BAGGAGE",
+              "content": "Carry-on baggage included"
+            },
+            {
+              "key": "FREE_CHECKED_BAGGAGE",
+              "content": "Checked baggage included"
+            },
+            {
+              "key": "PRODUCT_CATEGORY",
+              "content": "None"
+            },
+            {
+              "key": "PRODUCT_NAME",
+              "content": "Economy"
+            },
+            {
+              "key": "LOW_SEAT_COUNT",
+              "content": "<9 left"
+            },
+            {
+              "key": "TICKET_DESCRIPTION",
+              "content": "Once payment is confirmed, tickets will be issued within 1 hour"
+            },
+            {
+              "key": "SHOW_NOTICE",
+              "content": "{\"cabinClassLabel\":\"Economy\",\"mainSegmentCabinClass\":\"ECONOMY\"}"
+            }
+          ],
+          "price": {
+            "totalPrice": 662,
+            "averagePrice": 662,
+            "totalTax": 190,
+            "morePrice": {
+              "discountAverage": 662
+            },
+            "adult": {
+              "salePrice": 472,
+              "tax": 190,
+              "discount": 0,
+              "totalPrice": 662,
+              "morePrice": {
+                "ticketTotalPrice": 662,
+                "flightHotelDiscount": 0
+              }
+            },
+            "crossOutAveragePriceList": [],
+            "priceNoteList": []
+          },
+          "policyFlags": [
+            "SHARE_FLIGHT",
+            "CAN_REFUND_CHANGE_FILTER",
+            "ALL_SHARE_FLIGHT",
+            "FREE_CHECKED_BAGGAGE",
+            "ECONOMY",
+            "FREE_CHECKED_BAGGAGE_STRICT",
+            "CAN_REFUND_FILTER",
+            "CAN_CHANGE_FILTER",
+            "FREE_CARRY_ON_BAGGAGE"
+          ],
+          "policyMainGrade": "Y"
+        }
+      ],
+      "flagList": [
+        "HAS_CONSIGN",
+        "FREE_CHECKED_BAGGAGE",
+        "HAS_HAND",
+        "DIRECT_FLIGHT",
+        "FREE_CARRY_ON_BAGGAGE"
+      ]
+    },
+    {
+      "journeyList": [
+        {
+          "journeyNo": 1,
+          "transSectionList": [
+            {
+              "segmentNo": 1,
+              "transportType": "FLIGHT",
+              "departDateTime": "2026-12-22 20:45:00",
+              "arriveDateTime": "2026-12-22 22:55:00",
+              "duration": 130,
+              "departPoint": {
+                "cityCode": "BJS",
+                "airportCode": "PKX",
+                "terminal": ""
+              },
+              "arrivePoint": {
+                "cityCode": "SHA",
+                "airportCode": "PVG",
+                "terminal": "T1"
+              },
+              "flightInfo": {
+                "flightNo": "KN5977",
+                "airlineCode": "KN",
+                "stopList": [],
+                "craftInfo": {
+                  "craftType": "73V",
+                  "name": "Boeing 737-800"
+                }
+              }
+            }
+          ],
+          "duration": 130,
+          "dayCount": 0,
+          "journeyFlags": [
+            "LUGGAGE_DIRECT",
+            "DIRECT"
+          ]
+        }
+      ],
+      "policies": [
+        {
+          "policyId": "(trimmed)",
+          "seatCount": 9,
+          "gradeInfoList": [
+            {
+              "segmentNo": 1,
+              "grade": 1,
+              "journeyNo": 1,
+              "mainSegment": true,
+              "subClass": "I",
+              "gradeMultilingual": "Economy"
+            }
+          ],
+          "tagList": [
+            {
+              "key": "FREE_CARRY_ON_BAGGAGE",
+              "content": "Carry-on baggage included"
+            },
+            {
+              "key": "FREE_CHECKED_BAGGAGE",
+              "content": "Checked baggage included"
+            },
+            {
+              "key": "EXCLUSIVE_FARE",
+              "content": "Discounted fare"
+            },
+            {
+              "key": "TICKET_DESCRIPTION",
+              "content": "Once payment is confirmed, tickets will be issued within 45 minutes"
+            },
+            {
+              "key": "PRODUCT_CATEGORY",
+              "content": "None"
+            },
+            {
+              "key": "PRODUCT_NAME",
+              "content": "Economy"
+            },
+            {
+              "key": "SHOW_NOTICE",
+              "content": "{\"cabinClassLabel\":\"Economy\",\"mainSegmentCabinClass\":\"ECONOMY\"}"
+            }
+          ],
+          "price": {
+            "totalPrice": 642,
+            "averagePrice": 642,
+            "totalTax": 190,
+            "morePrice": {
+              "discountAverage": 642
+            },
+            "adult": {
+              "salePrice": 452,
+              "tax": 190,
+              "discount": 0,
+              "totalPrice": 642,
+              "morePrice": {
+                "ticketTotalPrice": 642,
+                "flightHotelDiscount": 0
+              }
+            },
+            "crossOutAveragePriceList": [],
+            "priceNoteList": []
+          },
+          "policyFlags": [
+            "CAN_REFUND_CHANGE_FILTER",
+            "LIMIT_PASSENGER_NUM",
+            "FREE_CHECKED_BAGGAGE",
+            "ECONOMY",
+            "FREE_CHECKED_BAGGAGE_STRICT",
+            "CAN_REFUND_FILTER",
+            "CAN_CHANGE_FILTER",
+            "FREE_CARRY_ON_BAGGAGE"
+          ],
+          "policyMainGrade": "Y"
+        }
+      ],
+      "flagList": [
+        "LOW_CARBON_EMISSION",
+        "HAS_CONSIGN",
+        "FREE_CHECKED_BAGGAGE",
+        "HAS_HAND",
+        "DIRECT_FLIGHT",
+        "FREE_CARRY_ON_BAGGAGE"
+      ]
+    },
+    {
+      "journeyList": [
+        {
+          "journeyNo": 1,
+          "transSectionList": [
+            {
+              "segmentNo": 1,
+              "transportType": "FLIGHT",
+              "departDateTime": "2026-12-22 10:25:00",
+              "arriveDateTime": "2026-12-22 11:55:00",
+              "duration": 90,
+              "departPoint": {
+                "cityCode": "BJS",
+                "airportCode": "PEK",
+                "terminal": "T3"
+              },
+              "arrivePoint": {
+                "cityCode": "TAO",
+                "airportCode": "TAO",
+                "terminal": ""
+              },
+              "flightInfo": {
+                "flightNo": "SC4658",
+                "airlineCode": "SC",
+                "stopList": [],
+                "craftInfo": {
+                  "craftType": "738",
+                  "name": "Boeing 737-800"
+                }
+              }
+            },
+            {
+              "segmentNo": 2,
+              "transportType": "FLIGHT",
+              "departDateTime": "2026-12-22 15:30:00",
+              "arriveDateTime": "2026-12-22 17:15:00",
+              "duration": 105,
+              "departPoint": {
+                "cityCode": "TAO",
+                "airportCode": "TAO",
+                "terminal": ""
+              },
+              "arrivePoint": {
+                "cityCode": "SHA",
+                "airportCode": "SHA",
+                "terminal": "T2"
+              },
+              "flightInfo": {
+                "flightNo": "SC4659",
+                "airlineCode": "SC",
+                "stopList": [],
+                "craftInfo": {
+                  "craftType": "738",
+                  "name": "Boeing 737-800"
+                }
+              }
+            }
+          ],
+          "duration": 410,
+          "dayCount": 0,
+          "journeyFlags": [
+            "ONE_STOP"
+          ]
+        }
+      ],
+      "policies": [
+        {
+          "policyId": "(trimmed)",
+          "seatCount": 6,
+          "gradeInfoList": [
+            {
+              "segmentNo": 1,
+              "grade": 1,
+              "journeyNo": 1,
+              "mainSegment": true,
+              "subClass": "T",
+              "gradeMultilingual": "Economy"
+            },
+            {
+              "segmentNo": 2,
+              "grade": 1,
+              "journeyNo": 1,
+              "mainSegment": false,
+              "subClass": "T",
+              "gradeMultilingual": "Economy"
+            }
+          ],
+          "tagList": [
+            {
+              "key": "FREE_CARRY_ON_BAGGAGE",
+              "content": "Carry-on baggage included"
+            },
+            {
+              "key": "FREE_CHECKED_BAGGAGE",
+              "content": "Checked baggage included"
+            },
+            {
+              "key": "PRODUCT_CATEGORY",
+              "content": "None"
+            },
+            {
+              "key": "PRODUCT_NAME",
+              "content": "Economy"
+            },
+            {
+              "key": "LOW_SEAT_COUNT",
+              "content": "<9 left"
+            },
+            {
+              "key": "TICKET_DESCRIPTION",
+              "content": "Once payment is confirmed, tickets will be issued within 20 minutes"
+            },
+            {
+              "key": "SHOW_NOTICE",
+              "content": "{\"cabinClassLabel\":\"Economy\",\"mainSegmentCabinClass\":\"ECONOMY\"}"
+            }
+          ],
+          "price": {
+            "totalPrice": 800,
+            "averagePrice": 800,
+            "totalTax": 260,
+            "morePrice": {
+              "discountAverage": 800
+            },
+            "adult": {
+              "salePrice": 540,
+              "tax": 260,
+              "discount": 0,
+              "totalPrice": 800,
+              "morePrice": {
+                "ticketTotalPrice": 800,
+                "flightHotelDiscount": 0
+              }
+            },
+            "crossOutAveragePriceList": [],
+            "priceNoteList": []
+          },
+          "policyFlags": [
+            "CAN_REFUND_CHANGE_FILTER",
+            "TRANSFER_POLICY",
+            "FREE_CHECKED_BAGGAGE",
+            "ECONOMY",
+            "FREE_CHECKED_BAGGAGE_STRICT",
+            "CAN_REFUND_FILTER",
+            "CAN_CHANGE_FILTER",
+            "FREE_CARRY_ON_BAGGAGE"
+          ],
+          "policyMainGrade": "Y"
+        }
+      ],
+      "flagList": [
+        "HAS_CONSIGN",
+        "FREE_CHECKED_BAGGAGE",
+        "HAS_HAND",
+        "FREE_CARRY_ON_BAGGAGE",
+        "SAME_AIRLINE_COMBINE"
+      ]
+    }
+  ],
+  "airlineList": [
+    {
+      "code": "3U",
+      "name": "Sichuan Airlines",
+      "lcc": false
+    },
+    {
+      "code": "KN",
+      "name": "China United Airlines",
+      "lcc": false
+    },
+    {
+      "code": "NS",
+      "name": "Hebei Airlines",
+      "lcc": false
+    },
+    {
+      "code": "HO",
+      "name": "Juneyao Airlines",
+      "lcc": false
+    },
+    {
+      "code": "FM",
+      "name": "Shanghai Airlines",
+      "allianceCode": "ST",
+      "lcc": false
+    },
+    {
+      "code": "MU",
+      "name": "China Eastern Airlines",
+      "allianceCode": "ST",
+      "lcc": false
+    },
+    {
+      "code": "HU",
+      "name": "Hainan Airlines",
+      "lcc": false
+    },
+    {
+      "code": "G5",
+      "name": "China Express Airlines",
+      "lcc": false
+    },
+    {
+      "code": "ZH",
+      "name": "Shenzhen Airlines",
+      "allianceCode": "SA",
+      "lcc": false
+    },
+    {
+      "code": "SC",
+      "name": "Shandong Airlines",
+      "lcc": false
+    },
+    {
+      "code": "CZ",
+      "name": "China Southern Airlines",
+      "lcc": false
+    },
+    {
+      "code": "MF",
+      "name": "Xiamen Airlines",
+      "allianceCode": "ST",
+      "lcc": false
+    },
+    {
+      "code": "CA",
+      "name": "Air China",
+      "allianceCode": "SA",
+      "lcc": false
+    }
+  ]
+}
